@@ -1,3 +1,9 @@
+> This is a copy of [Jwipe.PowerShell](https://github.com/joshmadakor1/Jwipe.PowerShell)
+> by Josh Madakor. I did not write it. The video and screenshots come from that
+> project.
+>
+> **Warning:** this script permanently erases the disk you select.
+
 <h1>JWipe - Disk Sanitization</h1>
 
  ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
